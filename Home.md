@@ -7,3 +7,4 @@ Sept 20, 2016
 - add email and phone to driver table
 - send text message invite to drivers using twilio
 - move driver to another group (or do we really care?)
+- UI -- show three types of stats in different colors
